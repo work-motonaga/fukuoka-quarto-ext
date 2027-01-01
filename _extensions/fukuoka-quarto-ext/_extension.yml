@@ -1,6 +1,6 @@
 title: Fukuoka Ability Quarto Extension
 author: work-motonaga
-version: 0.1.0
+version: 0.1.1
 quarto-required: ">=1.11.0"
 
 contributes:

@@ -82,3 +82,4 @@ if (-not $texText.Contains('example.qmd')) {
 }
 
 Write-Host '拡張機能の検証が完了しました。'
+exit 0

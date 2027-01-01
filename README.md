@@ -13,7 +13,7 @@ HTML / CSS 教材で共通利用する Quarto のLuaフィルター、PDF設定�
 教材プロジェクトのルートで、使用するバージョンのタグを指定して追加します。
 
 ```powershell
-quarto add work-motonaga/fukuoka-quarto-ext@v0.1.2
+quarto add work-motonaga/fukuoka-quarto-ext@v0.1.3
 ```
 
 導入後の `_extensions` は教材リポジトリへコミットしてください。日常のレンダリング時にネットワーク接続は必要ありません。

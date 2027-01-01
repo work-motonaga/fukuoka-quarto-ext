@@ -1,0 +1,7 @@
+# 受講者用と指導員用の PDF を output-pdf にまとめて出力するための設定。
+# 既存の render リストを除外パターンで無効化し、pre-render から必要なレンダーを実行する。
+project:
+  output-dir: .quarto/pdf-only-orchestrator
+  render:
+    - "!**/*.qmd"
+  pre-render: pwsh -NoProfile -File _extensions/work-motonaga/fukuoka-quarto-ext/scripts/render-pdf-only.ps1

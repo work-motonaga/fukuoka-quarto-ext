@@ -1,12 +1,12 @@
 # fukuoka-quarto-ext
 
-HTML / CSS 教材で共通利用する Quarto のLuaフィルター、PDF設定、フォント、補助スクリプトを配布します。
+教材で共通利用する Quarto の Lua フィルター、PDF 設定、フォント、補助スクリプトを配布します。
 
 ## 必要環境
 
-- Quarto 1.11.0以降
-- PDFを生成する場合はXeLaTeX
-- 画像注釈スクリプトを使う場合はPython 3.10以降、uv、Pillow
+- Quarto 1.11.0 以降
+- PDF を生成する場合は XeLaTeX
+- 画像注釈スクリプトを使う場合は Python 3.10 以降、uv、Pillow
 
 ## 導入
 
@@ -58,15 +58,17 @@ pwsh -NoProfile -File _extensions/work-motonaga/fukuoka-quarto-ext/scripts/rende
 
 ```powershell
 quarto remove work-motonaga/fukuoka-quarto-ext
-quarto add work-motonaga/fukuoka-quarto-ext@v0.2.0
+quarto add work-motonaga/fukuoka-quarto-ext@v0.1.4
 quarto list extensions
 quarto render
 ```
 
-`_extension.yml` のversionとGitHub Releaseのタグが一致することを確認してください。
+`_extension.yml` の version と GitHub Release のタグが一致することを確認してください。
 
 ## フォント
 
-UDEV Gothicを `fonts/UDEVGothic_HS_v2.2.0/` に同梱しています。フォントはSIL Open Font License 1.1で提供されており、同ディレクトリの `LICENSE` に原文を収録しています。
+UDEV Gothic を `fonts/UDEVGothic_HS_v2.2.0/` に同梱しています。
+フォントは SIL Open Font License 1.1 で提供されており、同ディレクトリの `LICENSE` にライセンスの原文を収録しています。
 
-拡張のコードとドキュメントにはリポジトリ直下のMIT Licenseを適用します。UDEV Gothicはフォント配下のSIL Open Font License 1.1の対象であり、MIT Licenseには置き換えられません。
+拡張のコードとドキュメントにはリポジトリ直下の MIT License を適用します。
+UDEV Gothic はフォント配下の SIL Open Font License 1.1 の対象であり、MIT License には置き換えられません。

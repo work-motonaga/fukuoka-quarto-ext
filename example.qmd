@@ -1,0 +1,22 @@
+---
+title: "fukuoka-quarto-ext 検証"
+lang: ja
+cover-source-path: true
+---
+
+# 表示確認
+
+指導員向けコールアウト、表、インラインコード、UDEV Gothic を確認します。
+
+::: {.callout-note .inst title="指導員向け補足"}
+通常版では表示されず、指導員版では表示されます。
+:::
+
+| 項目 | 値 |
+|---|---|
+| 拡張名 | `fukuoka-quarto-ext` |
+| 指導員向け | 表示切り替えを確認 |
+
+```text
+PDF の折り返しとフォントを確認します。
+```

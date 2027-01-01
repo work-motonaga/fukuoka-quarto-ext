@@ -1,0 +1,23 @@
+project:
+  type: default
+  output-dir: output
+
+filters:
+  - fukuoka-quarto-ext
+  - quarto
+
+format:
+  html:
+    number-sections: true
+  pdf:
+    pdf-engine: xelatex
+    documentclass: bxjsarticle
+    number-sections: true
+    classoption:
+      - a4paper
+      - xelatex
+      - ja=standard
+      - twoside
+
+execute:
+  echo: false

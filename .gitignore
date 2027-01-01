@@ -10,7 +10,6 @@
 *.out
 *.pdf
 *.tex
-!_extensions/**/resources/*.tex
 *.toc
 *.xdv
 
